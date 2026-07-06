@@ -1,4 +1,4 @@
-package com.jdevrohany.oneyeardsa;
+package com.jdevrohany.oneyeardsa.week1;
 
 import java.util.*;
 
